@@ -1,0 +1,15 @@
+# MCP server auto-generated files
+meta/
+.markdown_vault_mcp/
+
+# Obsidian workspace (machine-specific)
+.obsidian/workspace.json
+.obsidian/workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc

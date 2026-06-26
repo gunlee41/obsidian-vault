@@ -1,0 +1,22 @@
+{
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "./attachments",
+  "autoConvertHtml": true,
+  "defaultViewMode": "source",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "notes",
+  "promptDelete": false,
+  "showFrontmatter": true,
+  "showInlineTitle": false,
+  "showLineNumber": true,
+  "spellcheck": false,
+  "tabSize": 2,
+  "useTab": false,
+  "communityPluginSortOrder": "download",
+  "readableLineLength": true,
+  "strictLineBreaks": true,
+  "trashOption": "local",
+  "focusNewTab": false,
+  "showIndentGuide": true,
+  "livePreview": false
+}
